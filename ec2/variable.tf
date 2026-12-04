@@ -42,6 +42,6 @@ variable "instance_name"{
 
   type = string
 
-  default = "workshop-jenkins-261100610017"
+  default = "workshop-jenkins"
 }
 
